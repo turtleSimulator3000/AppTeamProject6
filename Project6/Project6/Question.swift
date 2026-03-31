@@ -1,0 +1,19 @@
+//
+//  Question.swift
+//  Project6
+//
+//  Created by Jeffrey Hu on 3/25/26.
+//
+
+import SwiftUI
+
+struct Question: Codable, Identifiable {
+    let id = UUID();
+    let question: String;
+    let A: String;
+    let B: String;
+    let C: String;
+    let D: String;
+    let answer: String;
+}
+
